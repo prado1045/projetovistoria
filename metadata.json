@@ -1,0 +1,6 @@
+{
+  "name": "Vistoria de Entrega",
+  "description": "Gerenciador de vistoria de entrega de imóveis com SQLite, cálculo de progresso e anexação direta de fotos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

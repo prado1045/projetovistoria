@@ -1,0 +1,24 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Background circle / accent inside foreground for modern contrast -->
+    <path
+        android:fillColor="#0051D5"
+        android:pathData="M54,18 A36,36 0 1 0 54,90 A36,36 0 1 0 54,18 Z" />
+
+    <!-- Clipboard Checklist overlay in white -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M44,34 H64 C65.1,34 66,34.9 66,36 V39 H42 V36 C42,34.9 42.9,34 44,34 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M38,38 H44 V41 H64 V38 H70 C71.1,38 72,38.9 72,40 V74 C72,75.1 71.1,76 70,76 H38 C36.9,76 36,75.1 36,74 V40 C36,38.9 36.9,38 38,38 Z M44,48 V50 H64 V48 H44 Z M44,56 V58 H64 V56 H44 Z M44,64 V66 H58 V64 H44 Z" />
+
+    <!-- Huge Checkmark over the clipboard in primary color -->
+    <path
+        android:fillColor="#00E676"
+        android:pathData="M60,54 L52,62 L48,58 L45,61 L52,68 L63,57 Z" />
+</vector>
